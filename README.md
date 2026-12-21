@@ -1,69 +1,52 @@
 <div align="center">
 
-<img src="./assets/header.svg" width="100%" alt="Anas Ezz, Mobile Software Engineer, Flutter"/>
+<img src="./assets/header-terminal.svg" width="100%" alt="Terminal: whoami, Anas Ezz, Mobile Software Engineer, Flutter, Alexandria, Egypt"/>
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/ezzans/)
-[![Email](https://img.shields.io/badge/Email-D14836?style=flat-square&logo=gmail&logoColor=white)](mailto:ezzanaswork@gmail.com)
-[![Portfolio](https://img.shields.io/badge/Portfolio-0F766E?style=flat-square&logo=googlechrome&logoColor=white)](https://anas3ezz.github.io)
-[![YouTube](https://img.shields.io/badge/YouTube-FF0000?style=flat-square&logo=youtube&logoColor=white)](https://www.youtube.com/@Anas3Ezz)
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Anas3Ezz/Anas3Ezz/output/snake-dark.svg"/>
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Anas3Ezz/Anas3Ezz/output/snake-light.svg"/>
+  <img src="https://raw.githubusercontent.com/Anas3Ezz/Anas3Ezz/output/snake-dark.svg" width="100%" alt="A snake eating my GitHub contribution graph, in red"/>
+</picture>
+
+<br/>
+
+[![Portfolio](https://img.shields.io/badge/Portfolio-ff5b3a?style=for-the-badge&logo=googlechrome&logoColor=140806&labelColor=ff5b3a)](https://anas3ezz.github.io)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-121213?style=for-the-badge&logo=linkedin&logoColor=ff5b3a)](https://www.linkedin.com/in/ezzans/)
+[![Email](https://img.shields.io/badge/Email-121213?style=for-the-badge&logo=gmail&logoColor=ff5b3a)](mailto:ezzanaswork@gmail.com)
+[![YouTube](https://img.shields.io/badge/YouTube-121213?style=for-the-badge&logo=youtube&logoColor=ff5b3a)](https://www.youtube.com/@Anas3Ezz)
 
 </div>
 
-## About
+## `> about`
 
-I'm a Mobile Software Engineer specializing in Flutter. For the past couple of
+I'm a Mobile Software Engineer specializing in Flutter. For the past three
 years I've been building apps for Android and iOS and getting them onto Google
 Play and the App Store. I like owning an app end to end, from how it's
 architected down to the day it ships, and I care about clean architecture and
 real-time features.
 
-Right now I'm a Flutter Software Engineer at Gosor Solutions. I also mentor
+Right now I'm a Mobile Software Engineer at Gosor Solutions. I also mentor
 Flutter trainees at EraaSoft and teach Flutter in Arabic on my YouTube channel.
 
-## Selected work
+## `> selected_work`
 
 <table>
 <tr>
-<td width="33%" valign="top">
-
-**EraaSoft**<br/>
-Student LMS for courses, enrollment and assignments. Feature modules over a
-repository layer, one network layer for auth and errors, push notifications
-that open the right screen.
-
-[Google Play](https://play.google.com/store/apps/details?id=com.eraasoft.gosor)
-
-</td>
-<td width="33%" valign="top">
-
-**Pact**<br/>
-Real-time accountability app for paired partners on Firebase. One user can
-run several independent partnerships, with invite codes that can't be guessed.
-
-[Google Play](https://play.google.com/store/apps/details?id=com.anas.pact)
-
-</td>
-<td width="33%" valign="top">
-
-**PennyTrack**<br/>
-Offline personal finance tracker with budgets, reports and CSV export. CI runs
-analysis and tests on every push before a release bundle is built.
-
-Private repo
-
-</td>
+<td width="33%"><a href="https://play.google.com/store/apps/details?id=com.eraasoft.gosor"><img src="./assets/project-lms.svg" width="100%" alt="EraaSoft LMS: courses, enrollment and assignments"/></a></td>
+<td width="33%"><a href="https://play.google.com/store/apps/details?id=com.anas.pact"><img src="./assets/project-pact.svg" width="100%" alt="Pact: real-time accountability app for paired partners"/></a></td>
+<td width="33%"><a href="https://play.google.com/store/apps/details?id=com.anasezz.pennytrack"><img src="./assets/project-pennytrack.svg" width="100%" alt="PennyTrack: offline finance tracker"/></a></td>
 </tr>
 </table>
 
-## Open source
+## `> open_source`
 
 - [bookia](https://github.com/Anas3Ezz/bookia): e-commerce bookstore app with Clean Architecture, Bloc/Cubit, REST APIs and Freezed
 - [taskati](https://github.com/Anas3Ezz/taskati): offline task manager using Hive
 
-## Toolbox
+## `> skills`
 
-<img src="https://skillicons.dev/icons?i=flutter,firebase,githubactions,git,androidstudio,figma,postman&theme=dark" />
+<img src="./assets/skills.svg" width="100%" alt="Skills: Flutter, Dart, Clean Architecture, BLoC, Firebase, Dio, Hive, unit testing, CI/CD, Google Play publishing"/>
 
-Clean Architecture, BLoC/Cubit, Dio and REST APIs, Hive, Freezed, unit testing, Google Play publishing
+<br/>
 
 <img src="./assets/footer.svg" width="100%" alt=""/>
