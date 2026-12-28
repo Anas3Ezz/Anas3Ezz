@@ -19,7 +19,7 @@
 
 ## `> about`
 
-I'm a Mobile Software Engineer specializing in Flutter. For the past three
+I'm a Mobile Software Engineer specializing in Flutter. For the past two
 years I've been building apps for Android and iOS and getting them onto Google
 Play and the App Store. I like owning an app end to end, from how it's
 architected down to the day it ships, and I care about clean architecture and
