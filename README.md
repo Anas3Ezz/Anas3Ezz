@@ -25,8 +25,14 @@ Play and the App Store. I like owning an app end to end, from how it's
 architected down to the day it ships, and I care about clean architecture and
 real-time features.
 
-Right now I'm a Mobile Software Engineer at Gosor Solutions. I also mentor
-Flutter trainees at EraaSoft and teach Flutter in Arabic on my YouTube channel.
+Right now I'm a Mobile Software Engineer at Gosor Solutions. I also teach at
+EraaSoft:
+
+- **Programming Instructor:** programming fundamentals and OOP in C++, for beginners
+- **Flutter Mentor:** mentored 300+ trainees in Flutter, BLoC/Cubit, Clean Architecture and API integration
+
+I teach Flutter in Arabic on [my YouTube channel](https://www.youtube.com/@Anas3Ezz) too,
+and you can read [what my students say](https://anas3ezz.github.io/#experience) on my portfolio.
 
 ## `> selected_work`
 
